@@ -12,7 +12,7 @@ inline constexpr uint16_t windowInitialHeight = 600;
 
 // Will be replaced by input later. -----------------------------------------------
 
-inline const glm::vec3 initialCameraPosition    = glm::vec3(0.0f, 0.0f, 3.0f);
+inline const glm::vec3 initialCameraPosition    = glm::vec3(0.0f, 0.0f, 10.0f);
 inline const glm::vec3 initialCameraFront       = glm::vec3(0.0f, 0.0f, -1.0f);
 inline const glm::vec3 initialCameraUp          = glm::vec3(0.0f, 1.0f, 0.0f);
 

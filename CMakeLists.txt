@@ -1,4 +1,4 @@
-add_library(CameraLib 
+add_library(CameraLib STATIC 
     source/Camera.cpp
 )
 

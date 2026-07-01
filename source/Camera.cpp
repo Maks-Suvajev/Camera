@@ -77,7 +77,7 @@ void Camera::processMouseInput(double xPosition, double yPosition)
 }
 
 
-void Camera::processScrollInput(double xOffset, double yOffset)
+void Camera::processScrollInput(double /*xOffset*/, double yOffset)
 {
 	cameraState.fov -= (float)yOffset;
 	if (cameraState.fov < lowFovLimit)
